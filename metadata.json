@@ -1,0 +1,6 @@
+{
+  "name": "DNT KARATE DATASPORT",
+  "description": "Hệ Thống Quản Lý Giải Đấu & Scoreboard WKF với Tự Động Sao Lưu Liên Tục",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

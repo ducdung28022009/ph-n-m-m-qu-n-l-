@@ -1,0 +1,302 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+  }
+}
+
+/* Original DNT KARATE DATASPORT Bracket Styles (explicit hex colors for html2canvas PDF safety) */
+.bracket-page {
+  width: 100%;
+  min-height: 460px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.bracket-rounds-grid {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+  width: max-content;
+  padding: 8px;
+}
+
+.bracket-round-col {
+  display: flex;
+  flex-direction: column;
+  width: 430px;
+  min-width: 430px;
+  position: relative;
+}
+
+.bracket-round-col.is-champion-col {
+  width: 360px;
+  min-width: 360px;
+}
+
+.bracket-match-slot {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-right: 70px;
+  box-sizing: border-box;
+}
+
+.bracket-round-col.is-champion-col .bracket-match-slot {
+  padding-right: 0;
+}
+
+.sd-bracket-card {
+  width: 360px;
+  min-width: 360px;
+  font-size: 15px;
+  position: relative;
+  cursor: pointer;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: transparent;
+}
+
+.sd-champion-card {
+  width: 360px;
+  min-width: 360px;
+  border: 2px solid #d97706;
+  border-radius: 8px;
+  background-color: #fffbeb;
+  overflow: hidden;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+.sd-champion-header {
+  background-color: #d97706;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 900;
+  text-align: center;
+  padding: 5px 10px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.sd-champion-body {
+  min-height: 58px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.sd-champion-name {
+  font-size: 16px;
+  font-weight: 900;
+  color: #92400e;
+  line-height: 1.2;
+}
+
+.sd-champion-club {
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+  line-height: 1.2;
+  margin-left: 4px;
+}
+
+.bracket-page-footer {
+  width: 100%;
+  margin-top: 12px;
+  padding: 8px 10px 4px;
+  border-top: 1px solid #cbd5e1;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  background-color: #ffffff;
+  letter-spacing: 0.2px;
+}
+
+.sd-row {
+  height: 50px;
+  min-height: 50px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border: 1px solid;
+  padding: 0 12px 0 15px;
+  position: relative;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.sd-color-bar {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  bottom: 4px;
+  width: 5px;
+  border-radius: 2px;
+}
+
+.sd-row-aka {
+  border-color: #dc2626;
+  background: linear-gradient(to right, #fee2e2 0%, #ffffff 90%);
+}
+
+.sd-row-aka .sd-color-bar {
+  background-color: #dc2626;
+}
+
+.sd-row-ao {
+  border-color: #2563eb;
+  background: linear-gradient(to right, #dbeafe 0%, #ffffff 90%);
+}
+
+.sd-row-ao .sd-color-bar {
+  background-color: #2563eb;
+}
+
+.sd-row-bye {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+}
+
+.sd-row-bye .sd-color-bar {
+  background-color: #cbd5e1;
+}
+
+.sd-flag-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-right: 7px;
+  position: relative;
+  z-index: 3;
+}
+
+.sd-text-center-area {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  z-index: 3;
+}
+
+.sd-label-line {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.sd-name-text {
+  display: inline;
+  font-size: 15px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.15;
+}
+
+.sd-club-inline {
+  display: inline;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #475569;
+  line-height: 1.15;
+}
+
+.sd-bye-text {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #94a3b8;
+  line-height: 1.15;
+  letter-spacing: 0.5px;
+}
+
+.sd-seed-tag {
+  background-color: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fcd34d;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 0 4px;
+  line-height: 14px;
+  border-radius: 3px;
+  margin-right: 5px;
+  flex-shrink: 0;
+}
+
+.senshu-badge {
+  background-color: #eab308;
+  color: #000000;
+  font-size: 8px;
+  font-weight: 900;
+  padding: 1px 4px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  line-height: 1.1;
+  flex-shrink: 0;
+}
+
+@keyframes blink-aka {
+  0% { opacity: 1; border-color: #dc2626; box-shadow: 0 0 35px rgba(220, 38, 38, 0.9); }
+  50% { opacity: 0.2; border-color: #1e293b; box-shadow: none; }
+  100% { opacity: 1; border-color: #dc2626; box-shadow: 0 0 35px rgba(220, 38, 38, 0.9); }
+}
+
+@keyframes blink-ao {
+  0% { opacity: 1; border-color: #2563eb; box-shadow: 0 0 35px rgba(37, 99, 235, 0.9); }
+  50% { opacity: 0.2; border-color: #1e293b; box-shadow: none; }
+  100% { opacity: 1; border-color: #2563eb; box-shadow: 0 0 35px rgba(37, 99, 235, 0.9); }
+}
+
+.winner-blink-aka {
+  animation: blink-aka 1s infinite ease-in-out;
+  border: 4px solid #dc2626;
+}
+
+.winner-blink-ao {
+  animation: blink-ao 1s infinite ease-in-out;
+  border: 4px solid #2563eb;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .bracket-page {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    page-break-after: always;
+    box-shadow: none !important;
+  }
+  .bracket-page:last-child {
+    page-break-after: auto;
+  }
+}
